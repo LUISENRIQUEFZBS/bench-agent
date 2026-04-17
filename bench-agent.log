@@ -1,0 +1,17 @@
+[2026-04-17T21:44:27.324Z] Modbus connected on /dev/ttyUSB0
+[2026-04-17T21:44:28.364Z] Sent data: {"temperature":22.183284759521484}
+[2026-04-17T21:44:29.355Z] Sent data: {"temperature":22.18401527404785}
+[2026-04-17T21:44:30.363Z] Sent data: {"temperature":22.183292388916016}
+[2026-04-17T21:44:31.355Z] Sent data: {"temperature":22.183319091796875}
+[2026-04-17T21:44:45.375Z] Modbus connected on /dev/ttyUSB0
+[2026-04-17T21:44:55.076Z] Modbus connected on /dev/ttyUSB0
+[2026-04-17T21:44:56.116Z] Sent data: {"temperature":22.177309036254883}
+[2026-04-17T21:44:57.107Z] Sent data: {"temperature":22.177932739257812}
+[2026-04-17T21:44:58.115Z] Sent data: {"temperature":22.17838478088379}
+[2026-04-17T21:44:59.107Z] Sent data: {"temperature":22.178640365600586}
+[2026-04-17T21:45:00.115Z] Sent data: {"temperature":22.178014755249023}
+[2026-04-17T21:45:01.107Z] Sent data: {"temperature":22.1783390045166}
+[2026-04-17T21:45:02.115Z] Sent data: {"temperature":22.17844009399414}
+[2026-04-17T21:45:03.736Z] Modbus connected on /dev/ttyUSB0
+[2026-04-17T21:45:04.777Z] Sent data: {"temperature":22.178319931030273}
+[2026-04-17T21:45:05.768Z] Sent data: {"temperature":22.17991065979004}
